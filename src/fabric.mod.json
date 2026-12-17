@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "zombiegolem",
+  "version": "${version}",
+  "name": "Zombie vs Golem",
+  "description": "Zombies tear iron golems apart.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["net.zombiegolem.ZombieGolemMod"],
+    "client": ["net.zombiegolem.ZombieGolemClient"]
+  },
+  "mixins": ["zombiegolem.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}
