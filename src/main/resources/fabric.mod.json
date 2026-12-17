@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "zombiegolem",
+  "version": "${version}",
+  "name": "Zombie vs Golem",
+  "description": "Zombies dismantle iron golems instead of being attacked by them.",
+  "environment": "*",
+  "entrypoints": { "main": ["net.zombiegolem.ZombieGolemMod"] },
+  "mixins": ["zombiegolem.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}
